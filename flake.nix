@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:robbins/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:robbins/nixpkgs/nixpkgs-unstable-gce";
     website-src = {
       url = "github:robbins/robbins.page-site";
       inputs.nixpkgs.follows = "nixpkgs";

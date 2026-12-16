@@ -32,6 +32,7 @@
       buildInputs = [
         (pkgs.terraform.withPlugins (p: [ p.hashicorp_null p.hashicorp_external p.hashicorp_google p.hashicorp_random ]))
         inputs.agenix.packages."${system}".agenix
+        pkgs.age
         pkgs.google-cloud-sdk
         pkgs.jq
       ];

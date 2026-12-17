@@ -67,11 +67,11 @@
     "serene-zola": {
       "flake": false,
       "locked": {
-        "lastModified": 1760798732,
-        "narHash": "sha256-AZBzLp3gWcufvDIj3Ra87zw3M3hFUz8SEF08tjEq4VQ=",
+        "lastModified": 1788748699,
+        "narHash": "sha256-/Dsl4z4h+5EkGAn8Jwl76BmuE0RiqU56J7oI3nf6Tls=",
         "owner": "isunjn",
         "repo": "serene",
-        "rev": "d13dc8def6257dadd911bc018699835b51c50951",
+        "rev": "96cbbbf79f27effd20e67562c06eecec6d605a6e",
         "type": "github"
       },
       "original": {
@@ -88,11 +88,11 @@
         "serene-zola": "serene-zola"
       },
       "locked": {
-        "lastModified": 1787338859,
-        "narHash": "sha256-2quiyRXFSnxHe9k3yfi6JeYXmd4PHVYwbLOo4xttQ8Q=",
+        "lastModified": 1797474203,
+        "narHash": "sha256-AlQVkCzdmb+/Qo3hdb7bwZAWby7NH0akzPh6CHJGOWY=",
         "owner": "robbins",
         "repo": "robbins.page-site",
-        "rev": "20e5981d7a01ab1a81eaa1c44e2fa78c414f939a",
+        "rev": "7f73497b5fe68509811c11a542eeb0c03cc244fd",
         "type": "github"
       },
       "original": {

@@ -30,7 +30,7 @@
   {
     devShells."${system}".default = pkgs.mkShell {
       buildInputs = [
-        (pkgs.terraform.withPlugins (p: [ p.hashicorp_null p.hashicorp_external p.hashicorp_google p.hashicorp_random ]))
+        (pkgs.terraform.withPlugins (p: [ p.hashicorp_null p.hashicorp_external p.hashicorp_google p.hashicorp_random p.hashicorp_local ]))
         inputs.agenix.packages."${system}".agenix
         pkgs.age
         pkgs.google-cloud-sdk

@@ -1,5 +1,5 @@
 # Secrets
-variable "ACCOUNT_JSON" {}
+variable "GOOGLE_CREDENTIALS" {}
 variable "INSTANCE_SSH_KEY" {}
 #variable "NIX_SIGNING_KEY" {}
 #variable "ROBBINS_PAGE_PEM" {}

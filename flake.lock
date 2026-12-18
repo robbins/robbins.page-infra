@@ -88,11 +88,11 @@
         "serene-zola": "serene-zola"
       },
       "locked": {
-        "lastModified": 1797474203,
-        "narHash": "sha256-AlQVkCzdmb+/Qo3hdb7bwZAWby7NH0akzPh6CHJGOWY=",
+        "lastModified": 1797634528,
+        "narHash": "sha256-Q1n6mDRVjZdPlr4bKxrC1i2G7Irne8S3QQPNmmQgsrc=",
         "owner": "robbins",
         "repo": "robbins.page-site",
-        "rev": "7f73497b5fe68509811c11a542eeb0c03cc244fd",
+        "rev": "af4e74aa67d409cfdc6d258939be847f91cb5012",
         "type": "github"
       },
       "original": {

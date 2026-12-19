@@ -54,21 +54,12 @@ jobs:
         with:
           credentials_json: '${{ secrets.GOOGLE_CREDENTIALS }}'
 
-      - name: HashiCorp - Setup Terraform
-      # You may pin to the exact commit or the version.
-      # uses: hashicorp/setup-terraform@633666f66e0061ca3b725c73b2ec20cd13a8fdd1
-        uses: hashicorp/setup-terraform@v3.1.2
-        with:
-          # The API token for a Terraform Cloud/Enterprise instance to place within the credentials block of the Terraform CLI configuration file.
-          cli_config_credentials_token: ${{ secrets.TF_USER_API_TOKEN }}
-        
-      - name: Terraform init
+      - name: Terraform Init and Apply
         id: init
-        run: terraform init
+        run: |
+          nix develop --command terraform init
+          nix develop --command terraform apply -auto-approve -input=false
         
-      - name: Terraform Apply
-        run: terraform apply  -auto-approve -input=false
-
       - name: Push updated flake.lock
         if: github.event.action == 'site_updated'
         run: |
